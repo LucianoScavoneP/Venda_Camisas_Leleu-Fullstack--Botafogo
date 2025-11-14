@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="../assets/css/style_2a.css" />
+
+
+    <style>
+             body {
+    background-color: #ffffff;
+    font-size: 1.1em;
+    font-family: 'Helvetica Neue', Arial, Helvetica, sans-serif;
+}
+.container{
+            margin: 5px auto;
+            max-width: 1100px;
+            padding: 10px;
+            display: flex;
+            background-color: #f8f8f8;      
+            flex-wrap: wrap;
+}
+label{      
+    display:inline; /* Faz cada label ocupar sua própria linha */
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: bold;
+    margin-top: 2px;
+    width: 2px;
+    height: 10px;
+    font-size: 20px;
+}
+/* p {
+  text-align: justify;
+  text-indent: 2ch;
+} */
+.item {
+            background-color: #5bfc04;
+            width: 500px;
+            height: 600px;
+            margin: 2px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            font-family: sans-serif;
+            font-size: 2em;
+            color: #594235;    
+            
+            }
+.item3 {
+            background-color: #5bfc04;
+            width: 500px;
+            height: 600px;
+            margin: 2px;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            font-family: sans-serif;
+            font-size: 2em;
+            color: #594235;
+           
+            } 
+h3 {
+  color:#000506;
+  font-size: 20px; /* Tamanho da fonte */
+  margin-top: 50px; /* Margem superior */
+  margin-bottom: 15px; /* Margem inferior */
+  text-align: justify; /* Alinhamento do texto */
+  line-height: 20px; /* Espaçamento fixo de 20 pixels */
+}
+h2 {
+  color:#000506;
+  font-size: 20px; /* Tamanho da fonte */
+  margin-top: 10px; /* Margem superior */
+  margin-bottom: 10px; /* Margem inferior */
+  text-align: justify; /* Alinhamento do texto */
+  line-height: 20px; /* Espaçamento fixo de 20 pixels */
+}
+h1 {
+  color:#000506;
+  font-size: 15px; /* Tamanho da fonte */
+  margin-top: 1px; /* Margem superior */
+  margin-bottom: 5px; /* Margem inferior */
+  text-align: justify; /* Alinhamento do texto */
+  line-height: 1px; /* Espaçamento fixo de 20 pixels */
+}
+h6 {
+  color:#000506;
+  font-size: 15px; /* Tamanho da fonte */
+  margin-top: 25px; /* Margem superior */
+  margin-bottom: 1px; /* Margem inferior */
+  text-align: justify; /* Alinhamento do texto */
+  line-height: 1px; /* Espaçamento fixo de 20 pixels */
+}
+h4 {
+  color:#000506;
+  font-size: 50px; /* Tamanho da fonte */
+  margin-top: 30px; /* Margem superior */
+  margin-bottom: 5px; /* Margem inferior */
+  text-align: center; /* Alinhamento do texto */
+  line-height: 20px; /* Espaçamento fixo de 20 pixels */
+}
+p {
+  font-size: 20px; /* Tamanho da fonte */
+  margin-top: 50px; /* Margem superior */
+  margin-bottom: 15px; /* Margem inferior */
+  text-align: center; /* Alinhamento do texto */
+  line-height: 20px; /* Espaçamento fixo de 20 pixels */
+}
+select {
+     width: 200px; /* Largura do conteúdo */
+     height: 10px; /* Altura do conteúdo */
+     padding: 10px; /* Espaçamento interno de todos os lados */
+     margin: 1px; /* Espaçamento externo de todos os lados */
+     line-height: 1px; /* Espaçamento fixo de 20 pixels */
+     margin-top: 1px; /* Margem superior */
+     margin-bottom:15px; /* Margem inferior */
+}
+p {
+  font-size: 20px; /* Tamanho da fonte */
+  margin-top: 50px; /* Margem superior */
+  margin-bottom: 15px; /* Margem inferior */
+  text-align: center; /* Alinhamento do texto */
+  line-height: 20px; /* Espaçamento fixo de 20 pixels */
+}
+/* Exemplo de CSS Grid: Layout de 2 colunas */
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 40px;
+}
+.minha_caixa1 {
+  width: 360px;
+  height: 2px;
+  background-color: rgb(255, 255, 255);
+  border: 2px solid rgb(10, 10, 10);
+  padding: 10px;
+  margin: 2spx;
+   display: flex;     /* Para centralizar o conteúdo */
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center;     /* Centraliza verticalmente */
+  font-size: 24px;   /* Tamanho do número */
+  margin: 2spx; /* Espaçamento externo de todos os lados */
+  margin-top: 10px; /* Margem superior */
+  margin-bottom: 25px; /* Margem inferior */
+}
+.minha_caixa2 {
+  width: 360px;
+  height: 2px;
+  background-color: rgb(255, 255, 255);
+  border: 2px solid rgb(10, 10, 10);
+  padding: 10px;
+  margin: 2spx;
+   display: flex;     /* Para centralizar o conteúdo */
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center;     /* Centraliza verticalmente */
+  font-size: 24px;   /* Tamanho do número */
+  margin: 2spx; /* Espaçamento externo de todos os lados */
+  margin-top: 10px; /* Margem superior */
+  margin-bottom: 25px; /* Margem inferior */
+}
+.minha_caixa3 {
+  width: 360px;  /* Largura da caixa */
+  height: 2px;    /* Altura da caixa */
+  background-color: rgb(255, 255, 255);
+  border: 2px solid rgb(10, 10, 10); /* Borda da caixa */
+  padding: 10px;
+  display: flex;     /* Para centralizar o conteúdo */
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center;     /* Centraliza verticalmente */
+  font-size: 24px;   /* Tamanho do número */
+  margin: 2spx; /* Espaçamento externo de todos os lados */
+  margin-top: 9px; /* Margem superior */
+  margin-bottom: 0px; /* Margem inferior */
+} 
+.box {
+    width: 30px;      /* Largura da caixa */
+    height: 30px;     /* Altura da caixa */
+    background-color: rgb(249, 249, 250);
+    border: 2px solid rgb(255, 253, 253); /* Borda da caixa */
+    display: flex;     /* Para centralizar o conteúdo */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center;     /* Centraliza verticalmente */
+    font-size: 24px;   /* Tamanho do número */
+    margin: 10px; /* Espaçamento externo de todos os lados */
+}
+.coluna-esquerda {
+  display: flex; /* Transforma o contêiner em um flex container */
+  flex-direction: column; /* Define a direção dos itens como linha (lado a lado) */
+  background-color: #89c6ec;
+  flex: 500; 
+  width: 20px;
+  height: 700px;
+  padding: 20px;
+  /* border: 1px solid black; */
+}
+.coluna-direita {
+  display: flex; /* Transforma o contêiner em um flex container */
+  flex-direction: column; /* Define a direção dos itens como linha (lado a lado) */
+  background-color: #F7F7F7;
+  flex: 500;
+  width: 20px;
+  height: 700px;
+  padding: 20px;
+  /* border: 12px solid black; */
+}
+.grid-item{
+  background-color: #f9fd02;
+  padding: 20px;
+   border-radius: 8px;
+  box-shadow: 2px 2px #028bfc;
+  border: 1px solid blue;
+}
+
+.item9 {
+  grid-column: 1 / span 2; /* Starts at column 1 and spans 2 columns */
+  grid-row: 1;
+}
+.item9 {
+  grid-column: 2 / span 2; /* Starts at column 1 and spans 2 columns */
+  grid-row: 1;
+}
+/* .container {
+  display: flex; /* Ativa o Flexbox */
+  /* flex-direction: row; Alinha os itens em linha */
+  /* grid-template-columns: 1fr 1fr; Cria duas colunas de igual tamanho (1 fraction) */
+  /* gap: 0px; Adiciona um espaço entre as colunas (opcional) */
+  /* background-color: #0afc02;
+  padding: 1rem 2rem; */
+  /* width: 80%; Define a largura do container */
+  /* margin: 0 auto; Centraliza o container na página */
+  /* max-width: 960px; Define uma largura máxima para o container */
+/* }  */
+ 
+ .banner {
+  width: 100%;
+  height: 600px; /* Exemplo de altura */
+  background-image: url('../sua-imagem-de-fundo.jpg');
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  color: rgb(255, 103, 2);
+  padding: 20px;
+  position: relative;
+}
+.button2 {
+  /* border: none;
+  background-color: #fc0202;
+  color: rgb(111, 2, 253);
+  padding: 5px 5px;
+  text-align: center;
+  text-decoration: none;
+  display: flex;
+  font-size: 10px;
+  margin: 1px 2px;
+  cursor: pointer;
+  gap: 300p  */
+  padding: 100px 100px;
+  display: flex; 
+  gap: 700px;
+  color:  #FFFFFF;
+} 
+
+.button {
+  border: none;
+  padding: 5px 5px;
+  text-align: center;
+  text-decoration: none;
+  display: flex;
+  font-size: 10px;
+  margin: 1px 2px;
+  cursor: pointer;
+  position: relative;
+  top: 40px; /* Moves the button 40px down from its original position */
+  padding: 2px 2px;
+  display: flex; 
+  gap: 100px;
+  color: #FFFFFF;
+} 
+.button3 {
+  border: none;
+  padding: 5px 5px;
+  text-align: center;
+  text-decoration: none;
+  display: flex;
+  font-size: 10px;
+  margin: 1px 2px;
+  cursor: pointer;
+  position: relative;
+  top: 40px; /* Moves the button 40px down from its original position */
+  padding: 2px 2px;
+  display: flex; 
+  gap: 100px;
+  color: #FFFFFF;
+} 
+button {
+    padding: 10px 10px;
+    background-color: #ffffff;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;  
+    cursor: pointer;
+    font-size: 1rem;
+    position: flex;  
+    bottom: 200px;
+    right: 890px; 
+    text-align: center;
+    text-decoration: none;
+    display: inline-flex; 
+    margin: 1px 2px;
+    gap: 20px;
+}
+
+
+/* .img {
+  float: ; /* Alinha a imagem à direita */
+  /* position: absolute; Permite posicionamento preciso */
+  /* top: 150; Posiciona no topo do container */
+  /* right: 100; Posiciona na direita do container */
+  /* width: 150px; Largura da imagem */
+  /* height: auto; Manter a proporção */
+  /* margin-left: 100px; Adiciona um pequeno espaço entre a imagem e o texto */
+/* } */ 
+.imagem-destaque {
+  float: right; /* Alinha a imagem à direita */
+  position: absolute; /* Permite posicionamento preciso */
+  top: 150; /* Posiciona no topo do container */
+  right: 10; /* Posiciona na direita do container */
+  width: 150px; /* Largura da imagem */
+  height: auto; /* Manter a proporção */
+  margin-left: 10px; /* Adiciona um pequeno espaço entre a imagem e o texto */
+} 
+
+/* Estiliza o contêiner com o ID 'conteudo-principal' */
+#conteudo-principal {
+ /* Usa o modelo de layout flexbox */
+  display: flex;
+ /* Alinha os itens um abaixo do outro (em coluna) */
+  flex-direction: row;
+ /* Centraliza os itens no eixo horizontal */
+  align-items: center;
+  display: grid
+}
+    </style>   
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="item" id="item">
+            <h4>LOJA</h4>
+             <h6>Alterar dados Cliente</h6>
+                                     <h6>Nome:</h6>
+                                    <div class="minha_caixa1">
+                                    </div>
+                                    <h1>CPF:</h1>
+                                    <div class="minha_caixa2">
+                                    </div>
+                                    <h1>Email:</h1>
+                                    <div class="minha_caixa1">
+                                    </div>
+                                    <h1>Celular</h1>
+                                    <div class="minha_caixa2">
+                                    </div>
+                                    <h1>Senha:</h1>
+                                    <div class="minha_caixa1">
+                                    </div>
+                                    <h1>Estado:</h1>
+                                    <div class="minha_caixa2">
+                                    </div>
+             
+             
+                <div class="button3"  value="Enviar">                                 
+                                
+                <button onclick="redirecionarPagina_Particular_Cliente_Com_Pedido_2()">Alterar</button>
+                        <script>
+                            function redirecionarPagina_Particular_Cliente_Com_Pedido_2()
+                                {
+                                    window.location.href="Pagina_Particular_Cliente_Com_Pedido_2.html";
+                                }
+                        </script>     
+                </div>              
+             
+        </div>   
+        <div class="item3" id="item3">
+            <h4>LELUE</h4>
+                                    <h6>CEP:</h6>
+                                    <div class="minha_caixa1">
+                                    </div>
+                                    <h1>Endereço:</h1>
+                                    <div class="minha_caixa2">
+                                    </div>
+                                    <h1>número:</h1>
+                                    <div class="minha_caixa1">
+                                    </div>
+                                    <h1>Complemento:</h1>
+                                    <div class="minha_caixa2">
+                                    </div>
+                                    <h1>Referencia: (opcional) </h1>
+                                    <div class="minha_caixa1">
+                                    </div>
+                                    <h1>Cidade:</h1>
+                                    <div class="minha_caixa2">
+                                    </div>  
+                                    <h1>Bairro:</h1>
+                                    <div class="minha_caixa3">  
+                                    </div> 
+           
+            <div class="button3"  value="Enviar">                                 
+                                
+                <button onclick="redirecionarPagina_Particular_Cliente_Com_Pedido_2()">Voltar</button>
+                        <script>
+                            function redirecionarPagina_Particular_Cliente_Com_Pedido_2()
+                                {
+                                    window.location.href="Pagina_Particular_Cliente_Com_Pedido_2.html";
+                                }
+                        </script>     
+                </div>               
+        </div>
+        <!-- <div class="item2" id="item2">Distrações:  
+        <h2>nenhuma</h2>              
+        </div> -->
+    </div>
+    <!-- <footer>
+    &copy; 2025 Meu Site. Todos os direitos reservados.
+    </footer> -->
+                                    
+</body>
+</html>
